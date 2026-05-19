@@ -1,0 +1,25 @@
+# Secrets & local config
+backend-node/.env
+backend-node/firebase-service-account.json
+DermaScan/local.properties
+
+# Node
+backend-node/node_modules/
+
+# Android build
+DermaScan/.gradle/
+DermaScan/build/
+DermaScan/app/build/
+DermaScan/.idea/
+DermaScan/*.iml
+DermaScan/.cxx/
+DermaScan/captures/
+DermaScan/.externalNativeBuild/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Cursor / assets (optional local)
+.cursor/
